@@ -45,7 +45,7 @@
     </modules>
 
     <properties>
-        <revision>0.4.8-wedatasphere-SNAPSHOT</revision>
+        <revision>0.4.9-wedatasphere-SNAPSHOT</revision>
         <linkis.version>2.1.4-SNAPSHOT</linkis.version>
         <junit.version>5.13.3</junit.version>
         <dss.version>1.12.0-SNAPSHOT</dss.version>
@@ -76,7 +76,7 @@
         <jetty.version>9.4.54.v20240208</jetty.version>
         <spring-security.vertion>6.4.4</spring-security.vertion>
         <commons-beanutils.version>1.11.0</commons-beanutils.version>
-        <netty.version>4.1.125.Final</netty.version>
+        <netty.version>4.1.132.Final</netty.version>
     </properties>
 
 
@@ -210,6 +210,11 @@
                 <artifactId>junit-vintage-engine</artifactId>
                 <version>${junit.version}</version>
                 <scope>test</scope>
+            </dependency>
+            <dependency>
+                <groupId>com.google.guava</groupId>
+                <artifactId>guava</artifactId>
+                <version>33.7.2-jre</version>
             </dependency>
             <dependency>
                 <groupId>io.netty</groupId>
