@@ -5940,10 +5940,10 @@ locate-path@^6.0.0:
   dependencies:
     p-locate "^5.0.0"
 
-lodash-es@^4.17.15, lodash-es@^4.17.21, lodash-es@4.17.21:
-  version "4.17.21"
-  resolved "http://10.107.103.115:8001/lodash-es/download/lodash-es-4.17.21.tgz"
-  integrity sha1-Q+YmxG5lkbd1C+srUBFzkMYJ4+4=
+lodash-es@^4.17.15, lodash-es@^4.17.21, lodash-es@4.18.1:
+  version "4.18.1"
+  resolved "http://10.107.103.115:8001/lodash-es/download/lodash-es-4.18.1.tgz"
+  integrity sha1-uWLuuA2dmDqQC/NClh+3QYyhCx0=
 
 lodash.debounce@^4.0.8:
   version "4.0.8"

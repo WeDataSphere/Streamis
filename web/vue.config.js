@@ -90,6 +90,16 @@ module.exports = {
       })
       .end()
     if (process.env.NODE_ENV === 'production') {
+      // svgo 已升级到 2.x，而 cssnano4 的 postcss-svgo 仅兼容 svgo 1.x API，
+      // 项目 CSS 无内联 SVG，这里直接关闭 cssnano 的 svgo 压缩，避免构建报错
+      if (config.plugins.has('optimize-css')) {
+        config.plugin('optimize-css').tap((args) => {
+          if (args[0] && args[0].cssnanoOptions && Array.isArray(args[0].cssnanoOptions.preset)) {
+            args[0].cssnanoOptions.preset[1] = Object.assign({}, args[0].cssnanoOptions.preset[1], { svgo: false })
+          }
+          return args
+        })
+      }
       config.plugin('compress').use(FileManagerPlugin, [{
         onEnd: {
           // 先删除根目录下的zip包
